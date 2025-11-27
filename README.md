@@ -1,0 +1,1 @@
+A browser-based Responsive Tic Tac Toe game built with HTML, CSS, and JavaScript. Includes win detection, draw handling, and reset functionality.
